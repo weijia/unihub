@@ -471,7 +471,7 @@
     },
     {
       "id": "com.unihub.password-manager",
-      "name": "密码管理器",
+      "name": "密码���理器",
       "version": "1.0.0",
       "description": "密码管理器 - 安全存储和管理密码，支持密码生成和分类管理",
       "author": {
