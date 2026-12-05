@@ -471,7 +471,7 @@
     },
     {
       "id": "com.unihub.password-manager",
-      "name": "密码���理器",
+      "name": "密码管理器",
       "version": "1.0.0",
       "description": "密码管理器 - 安全存储和管理密码，支持密码生成和分类管理",
       "author": {
@@ -614,7 +614,7 @@
     },
     {
       "id": "com.unihub.todolist",
-      "name": "待办清单",
+      "name": "待办��单",
       "version": "1.0.0",
       "description": "优雅的待办事项管理工具 - 支持分类、优先级、提醒和统计",
       "author": {
