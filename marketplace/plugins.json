@@ -43,7 +43,7 @@
       "id": "com.unihub.calc-paper",
       "name": "计算稿纸",
       "version": "1.0.0",
-      "description": "计算稿纸 - 快速计算、保存和管理计算草稿",
+      "description": "计算稿纸 - 快��计算、保存和管理计算草稿",
       "author": {
         "name": "UniHub Team",
         "email": "team@unihub.dev",
@@ -614,7 +614,7 @@
     },
     {
       "id": "com.unihub.todolist",
-      "name": "���办清单",
+      "name": "待办��单",
       "version": "1.0.0",
       "description": "优雅的待办事项管理工具 - 支持分类、优先级、提醒和统计",
       "author": {
